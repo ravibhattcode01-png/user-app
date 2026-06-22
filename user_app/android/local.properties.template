@@ -1,0 +1,7 @@
+# Yeh file automatically generate hoti hai flutter build ke time
+# Agar manually banana ho toh:
+# flutter.sdk=C:\\fluttersdks\\flutter_3_24_5
+# flutter.buildMode=release
+# flutter.versionName=1.0.0
+# flutter.versionCode=1
+# sdk.dir=C:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk
